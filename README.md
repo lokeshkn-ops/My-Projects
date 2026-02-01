@@ -1,0 +1,1 @@
+This repository contains a collection of my basic and beginner-level projects developed while learning and practicing programming, data analysis, and machine learning concepts.Each project focuses on understanding core fundamentals, problem-solving techniques, and practical implementation using Python and related libraries.
